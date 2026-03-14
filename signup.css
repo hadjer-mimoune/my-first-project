@@ -1,0 +1,66 @@
+
+*{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.body{
+    background-image: url('images/background1.jpg');
+}
+.signup_form{
+    background-color: rgba(225, 222, 168,0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 8px;
+    position: center;
+    align-items: center;
+    outline: auto;
+    font-size: large;
+    margin: 200px; 
+    border: 3px solid black;
+
+}
+.sign_input{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    font-size: larger;
+    padding:7px;
+    margin: 10px;
+    border-radius: 8px;
+}
+.signup_input{
+    font-size: larger;
+    font-weight: 900;
+}
+.sign_input:hover{
+    outline: 3px  solid rgb(37, 34, 19);
+}
+.signup_btn{
+    font-size: larger;
+    font-weight: 900; 
+    margin: 30px;
+    padding: 10px;
+    border-radius: 8px;
+    transition-property: background-color;
+    transition-duration: 11ms;
+    transition-delay: 1ms;
+    transition-timing-function: ease-in-out;
+  
+}
+.signup_btn:hover{
+    background-color: rgba(132, 156, 122, 0.5);
+}
+.gender{
+   font-size: xx-large;
+   margin: 65px;
+}
+.radio{
+   width:70px;
+}
+input[type="radio"] {
+    width: 25px;      /* تحديد العرض */
+    height: 25px;     /* تحديد الطول */
+    vertical-align: middle; /* لضمان محاذاة الزر مع النص الذي بجانبه */
+    accent-color:  rgba(132, 156, 122, 0.5);  /* اختيار لون الزر عند الضغط عليه (اختياري) */
+}

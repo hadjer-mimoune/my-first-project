@@ -1,0 +1,64 @@
+*{
+  font-family: "Rozha One", serif;
+  font-weight: 400;
+  font-style: normal;
+  padding: 200 190;
+
+}
+body{
+    background-color: #d1c3b3;
+}
+.menu{
+    display: flex;
+    list-style-type: upper-roman;
+    color: #432818;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    padding-left: 20px;
+    box-shadow: 0px 10px 10px 10px #5c483f;
+    position: sticky;
+    top: 0px;
+    z-index: 100;
+    background-color: #d1c3b3;
+
+}
+.menu_item{
+    display: inline;
+    padding: 15px 15px;
+    font-size:xx-large;
+   
+}
+.cart{
+    display: flex;
+    padding: 20px 100px ;
+    justify-content: space-between;
+    align-items: flex-start;
+    background-color: #d1c3b3;
+    gap: 100px;
+}
+.client_info{
+    background-color: rgb(219, 218, 178);
+    width: 100%;
+    padding: 20px;
+    border-radius: 4px;
+    margin-bottom: 40px;
+}
+.cart_h1{
+    color:black;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.cart_info_inputs{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.cart_lable{
+    display: block;
+    font-size: 15px;
+    color: rgb(39, 26, 10);
+    margin-bottom: 5px;
+}
